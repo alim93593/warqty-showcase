@@ -34,6 +34,10 @@ Warqty turns your phone camera into a clean, sharp document scanner. Point, capt
 - Works offline and stays light on memory, so it runs well on mid-range phones
 - Every exported page carries a small "Scanned by Warqty" footer
 
+### Screenshots
+
+<p align="center"><img src="assets/screenshots/1-crop.jpg" width="18%"> <img src="assets/screenshots/2-filter.jpg" width="18%"> <img src="assets/screenshots/3-review.jpg" width="18%"> <img src="assets/screenshots/4-share.jpg" width="18%"> <img src="assets/screenshots/5-share-more.jpg" width="18%"> </p>
+
 ### Demo video
 
 [Watch the 24 second promo](assets/Warqty-promo-with-share.mp4)
@@ -59,6 +63,10 @@ Warqty turns your phone camera into a clean, sharp document scanner. Point, capt
 - واجهة بالعربي المصري والإنجليزي مع دعم كامل للكتابة من اليمين لليسار
 - بتشتغل بدون إنترنت وخفيفة على الذاكرة، فتمشي كويس على الموبايلات المتوسطة
 - كل صفحة مُصدَّرة عليها تذييل صغير "Scanned by Warqty"
+
+### لقطات الشاشة
+
+<p align="center"><img src="assets/screenshots/1-crop.jpg" width="18%"> <img src="assets/screenshots/2-filter.jpg" width="18%"> <img src="assets/screenshots/3-review.jpg" width="18%"> <img src="assets/screenshots/4-share.jpg" width="18%"> <img src="assets/screenshots/5-share-more.jpg" width="18%"> </p>
 
 ### فيديو العرض
 
