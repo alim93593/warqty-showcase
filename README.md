@@ -40,7 +40,9 @@ Warqty turns your phone camera into a clean, sharp document scanner. Point, capt
 
 ### Demo video
 
-[Watch the 24 second promo](assets/Warqty-promo-with-share.mp4)
+[![Warqty promo](https://img.youtube.com/vi/Hq59XSNLkrw/hqdefault.jpg)](https://youtu.be/Hq59XSNLkrw)
+
+[Watch the 24 second promo on YouTube](https://youtu.be/Hq59XSNLkrw)
 
 ---
 
@@ -70,7 +72,9 @@ Warqty turns your phone camera into a clean, sharp document scanner. Point, capt
 
 ### فيديو العرض
 
-[شاهد الفيديو (24 ثانية)](assets/Warqty-promo-with-share.mp4)
+[![Warqty promo](https://img.youtube.com/vi/Hq59XSNLkrw/hqdefault.jpg)](https://youtu.be/Hq59XSNLkrw)
+
+[شاهد الفيديو على يوتيوب (24 ثانية)](https://youtu.be/Hq59XSNLkrw)
 
 ---
 
